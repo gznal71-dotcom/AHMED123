@@ -1,0 +1,8 @@
+"$schema" = "https://open-api.netlify.com/netlify.schema.json"
+
+# This repository currently contains no application source (only README.md,
+# LICENSE and .gitignore), so there is nothing to compile: no build command
+# and no Node version are needed. Netlify publishes the repository root as-is.
+# When an app is added, set `command` and point `publish` at its output folder.
+[build]
+  publish = "."
